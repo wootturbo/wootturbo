@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-[https://wturbo.sverben.nl](wturbo)
+[wturbo](https://wturbo.sverben.nl)
 <!--
 **wootturbo/wootturbo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
